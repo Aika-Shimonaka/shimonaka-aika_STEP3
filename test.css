@@ -1,0 +1,47 @@
+body {
+    font-family: "Yu Gothic","Helvetica",sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+header {
+    text-align: center;
+    background-color: rgb(238, 252, 52);
+    height: auto;
+    width: 800px;
+    padding: 20px 0 ;
+}
+main {
+    width:800px;
+    display:flex;
+}
+nav {
+    background-color:#72C6EF ;
+    width: 250px;
+    height: 400px;
+    margin: 0;
+    padding: 10px 20px;
+}
+form {
+    background-color: papayawhip;  
+    width:550px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+table {
+    margin:auto;
+}
+button {
+    align-self: flex-end;
+    margin-right: 40px;
+    margin-bottom: 40px;
+}
+footer {
+    background-color: #8f539b;
+    width:800px ;
+    height: 100px;
+    margin: 0%;
+}
